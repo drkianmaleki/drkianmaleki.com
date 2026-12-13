@@ -1,8 +1,7 @@
 // drkianmaleki.com — behaviour
 // 1. Theme: Midnight by default, Paper from the toggle in the running head (remembered per browser).
 // 2. Weekly phrase: same list and week rule as before; it also turns over every 9 s while the page is open; click to skip.
-// 3. Equation field: scatters the faint equations across the title block into free space, never over text or figures.
-// 4. Figure 1: a feed-forward network running forward passes on a canvas.
+// 3. Figure 1: a feed-forward network running forward passes on a canvas.
 (function(){
   // Midnight by default; the visitor can switch to paper, and the choice is remembered in this browser.
   var root=document.documentElement, btn=document.getElementById('mode');
@@ -45,56 +44,6 @@
     el.addEventListener('click',function(){clearInterval(timer);timer=setInterval(function(){if(!document.hidden)next();},9000);});
   }
   var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
-})();
-
-(function(){
-  // Scatter the equation field across the title block. Never over text or the figure,
-  // except the large name, which may carry a faint equation behind it.
-  var hero=document.getElementById('top'), field=hero.querySelector('.field'); if(!field) return;
-  var eqs=[].slice.call(field.children);
-  var hardSel='.hero__text .label, .author, .tagline, .abstract, .quick, .hero__fig';
-  function overlaps(a,b,m){return !(a.x+a.w+m<b.x||b.x+b.w+m<a.x||a.y+a.h+m<b.y||b.y+b.h+m<a.y);}
-  var COLS=4, ROWS=3;
-  function place(){
-    var hr=hero.getBoundingClientRect(), HW=hr.width, HH=hr.height;
-    var obs=[].slice.call(hero.querySelectorAll(hardSel)).map(function(o){var r=o.getBoundingClientRect();return {x:r.left-hr.left,y:r.top-hr.top,w:r.width,h:r.height};});
-    var placed=[], seed=20251109;
-    function rnd(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;}
-    function free(c){
-      if(c.x<6||c.x+c.w>HW-6||c.y<6||c.y+c.h>HH-6) return false;
-      return !obs.some(function(o){return overlaps(c,o,14);})&&!placed.some(function(o){return overlaps(c,o,18);});
-    }
-    eqs.forEach(function(el){el.classList.remove('is-placed');el.style.left='0px';el.style.top='0px';});
-    // widest first, so the long equations get room and the short ones fill the gaps
-    var order=eqs.map(function(el,idx){return {el:el,idx:idx,w:el.offsetWidth,h:el.offsetHeight};}).sort(function(a,b){return b.w-a.w;});
-    order.forEach(function(q){
-      var w=q.w, h=q.h, best=null, t;
-      var cx=q.idx%COLS, cy=Math.floor(q.idx/COLS)%ROWS, cw=HW/COLS, ch=HH/ROWS;
-      for(t=0;t<120&&!best;t++){ // first inside this equation's own cell of a 4 x 3 grid, so they spread
-        var c={x:cx*cw+rnd()*Math.max(1,cw-w),y:cy*ch+rnd()*Math.max(1,ch-h),w:w,h:h};
-        if(free(c)) best=c;
-      }
-      for(t=0;t<200&&!best;t++){ // then anywhere in the title block
-        var d={x:6+rnd()*(HW-w-12),y:6+rnd()*(HH-h-12),w:w,h:h};
-        if(free(d)) best=d;
-      }
-      if(!best){ // last, a full sweep from a random offset: finds a free spot whenever one exists
-        var step=10, nx=Math.max(1,Math.floor((HW-w-12)/step)), ny=Math.max(1,Math.floor((HH-h-12)/step));
-        var ox=Math.floor(rnd()*nx), oy=Math.floor(rnd()*ny);
-        for(var iy=0;iy<ny&&!best;iy++){for(var ix=0;ix<nx&&!best;ix++){
-          var e={x:6+((ix+ox)%nx)*step,y:6+((iy+oy)%ny)*step,w:w,h:h};
-          if(free(e)) best=e;
-        }}
-      }
-      if(best){placed.push(best);q.el.style.left=Math.round(best.x)+'px';q.el.style.top=Math.round(best.y)+'px';q.el.classList.add('is-placed');}
-    });
-  }
-  var raf=null;
-  function schedule(){if(raf)cancelAnimationFrame(raf);raf=requestAnimationFrame(place);}
-  place();
-  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(schedule);}
-  window.addEventListener('load',schedule);
-  window.addEventListener('resize',schedule);
 })();
 
 (function(){
