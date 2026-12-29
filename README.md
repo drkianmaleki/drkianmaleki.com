@@ -20,7 +20,7 @@ Source code for [drkianmaleki.com](https://drkianmaleki.com) — personal portfo
 The `design/` folder contains Python scripts that generate the logo and favicon assets.
 It is listed in `.gitignore` and never committed — only the generated output files in `assets/` and the root favicons are committed.
 
-See [design/README.md](design/README.md) for setup and usage.
+Setup and usage are in `design/README.md`, which is local only like the rest of the folder.
 
 ## Regenerate equations and Figure 2
 
