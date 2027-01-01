@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 
-  <title>Kian Maleki, PhD — Data Scientist, Fraud & Risk Modeling</title>
-  <meta name="description" content="Kian Maleki is a data scientist and physics PhD who builds fraud-risk models, from claim-level SQL data to calibrated, SHAP-explained scores, and open-source tools for model evaluation.">
+  <title>Kian Maleki, PhD — Data Scientist, Machine Learning, Statistical Modeling</title>
+  <meta name="description" content="Kian Maleki is a data scientist and physics PhD who builds open-source tools for model evaluation.">
   <meta name="author" content="Kian Maleki">
 
-  <meta property="og:title" content="Kian Maleki, PhD — Data Scientist, Fraud & Risk Modeling">
-  <meta property="og:description" content="Data scientist and physics PhD building fraud-risk models and open-source tools for model evaluation.">
+  <meta property="og:title" content="Kian Maleki, PhD — Data Scientist, Machine Learning, Statistical Modeling">
+  <meta property="og:description" content="Data scientist and physics PhD building open-source tools for model evaluation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://drkianmaleki.com/">
   <meta property="og:image" content="https://drkianmaleki.com/assets/kian-logo-production.png">
@@ -40,7 +40,7 @@
     </a>
     <div class="head__right">
       <nav class="nav" aria-label="Main navigation">
-        <a href="#focus">Focus</a>
+        <!-- <a href="#focus">Focus</a> -->
         <a href="#projects">Projects</a>
         <a href="#research">Research</a>
         <a href="#education">Education</a>
@@ -56,13 +56,20 @@
 <section class="hero" id="top" aria-labelledby="headline">
   <div class="page hero__grid">
     <div class="hero__text">
-      <p class="label">Data Scientist · Fraud &amp; Risk Modeling · Machine Learning</p>
+      <p class="label">Data Scientist · Machine Learning · Statistical Modeling</p>
       <h1 class="title" id="headline">Kian Maleki<span class="phd">, PhD</span></h1>
       <p class="author">Scientific computing meets trustworthy AI.</p>
       <button class="tagline" id="tagline" type="button" title="This phrase changes once a week. Click to read another." aria-live="polite">Beautiful equations, quiet machines</button>
       <div class="abstract">
-        <span class="label">Abstract</span>
-        <p>I build fraud-risk models for unemployment insurance investigations, end to end: from the SQL that assembles a claim-level dataset to calibrated classifier scores, explained with SHAP globally and claim by claim. A physics PhD and ten years of statistical modeling taught me one habit: <strong>quantify the uncertainty, find where a model can fail, and explain the result to the people who act on it.</strong></p>
+        <span class="label">About me</span>
+        <div>
+          <p>In the past 10 years or so, I have been exploring physics, math, probability and statistics, and of course coding. My master’s at Creighton University was focused on statistical mechanics and particle physics. My PhD at the University of Iowa was different. The first two years of my PhD were in string theory and the last five years were in condensed matter.</p>
+          <p>I have done many things in my long graduate life: developing models from scratch, fitting models to noisy data, incorporating different statistical and computational tools, simulations and more. I particularly enjoy expressing things with numbers. So much so that if I had children, I would name them <i>A</i><sub>1</sub>, <i>A</i><sub>2</sub> and so on, and (naturally) change our last names to the sum of <i>A</i><sub><i>i</i></sub> 🙂.</p>
+          <p>Right after my PhD, I taught myself many new topics in machine learning models, including evaluation, classification and regression, just having fun with them. I did not leave AI alone. I did some research into AI reasoning and how LLMs work.</p>
+          <p>I have been led by curiosity, productivity and results. For a short period during my PhD, I decided to work 6 days and rest 2 days (an 8-day week!) to increase my productivity 😎. I have now decided not to stay in academia and to move into industry. I have been sharpening my industry-related skills since my PhD.</p>
+          <p>I think mathematics is like a smooth wine, and physics is the cheese and the bread.</p>
+          <p>I meditate, play chess, write novels and walk in nature in my free time.</p>
+        </div>
         <div class="quick" aria-label="External profile links">
           <a href="https://github.com/drkianmaleki">GitHub</a>
           <a href="https://linkedin.com/in/kian-maleki-phd">LinkedIn</a>
@@ -78,85 +85,101 @@
 
 <div class="page">
 
+<!-- FOCUS: placeholder, not shown to visitors.
+     To bring it back, write the text below, then remove the comment marks around this section
+     and around the Focus link in the menu above.
 <section class="sec" id="focus" aria-labelledby="h-focus">
   <div class="sec__body">
     <div class="sec__head">
       <h2 id="h-focus">Focus</h2>
-      <p class="deck">Three areas, one thread: careful modeling.</p>
-      <p class="lead">My PhD in physics at the University of Iowa meant seven years of fitting statistical models and simulations of real materials and quantum systems to noisy experimental data, with maximum likelihood, Bayesian inference, Monte Carlo and the bootstrap. The connecting idea is the same: build models, test their limits, and explain when they should be trusted.</p>
+      <p class="lead">Text goes here.</p>
     </div>
   </div>
-  <div class="sec__wide">
-    <ul class="areas">
-      <li>
-        <h3>Fraud &amp; Financial Risk</h3>
-        <ul class="kw">
-          <li>Fraud-risk scoring</li>
-          <li>claim-level SQL datasets</li>
-          <li>class imbalance</li>
-          <li>out-of-time validation</li>
-          <li>probability calibration</li>
-          <li>bootstrap confidence intervals</li>
-          <li>SHAP explanations, global and per claim</li>
-        </ul>
-      </li>
-      <li>
-        <h3>Machine Learning &amp; Model Evaluation</h3>
-        <ul class="kw">
-          <li>Classifier ambiguity</li>
-          <li>calibration</li>
-          <li>threshold-dependent behavior</li>
-          <li>finite-horizon learning-curve prediction</li>
-          <li>conservative extrapolation</li>
-          <li>experiment tracking</li>
-          <li>reproducible benchmarks</li>
-        </ul>
-      </li>
-      <li>
-        <h3>AI Harnesses &amp; Automation</h3>
-        <ul class="kw">
-          <li>Agent harnesses and orchestration</li>
-          <li>tool use with verification loops</li>
-          <li>automating research workflows</li>
-          <li>industry process automation</li>
-          <li>evaluation and monitoring</li>
-          <li>reproducible pipelines</li>
-        </ul>
-      </li>
-    </ul>
-  </div>
 </section>
+-->
 
 <section class="sec" id="projects" aria-labelledby="h-projects">
   <div class="sec__body">
     <div class="sec__head">
-      <h2 id="h-projects">Selected R&amp;D projects</h2>
+      <h2 id="h-projects">Independent Research &amp; Development</h2>
       <p class="deck">Projects with a research spine.</p>
-      <p class="lead">I build these open-source projects outside work. They test reliability, expose failure modes, and connect mathematical ideas to usable AI systems.</p>
+      <p class="lead">I build these open-source projects. They test reliability, expose failure modes, and connect mathematical ideas to usable AI systems.</p>
     </div>
     <ul class="ledger">
       <li>
-        <div><h3>Ambiguity Range Framework</h3><span class="cat">Model Evaluation</span></div>
-        <a class="repo" href="https://github.com/drkianmaleki/ambiguity-framework">View project ↗</a>
-        <p>Classifier diagnostics for errors near the decision threshold that AUC can hide.</p>
+        <div><h3>Kaggle competition: Predicting Employee Attrition</h3><span class="cat">Machine Learning</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/kaggle-s6e12-employee-attrition">View project ↗</a>
+        <p>Developed a harness to make 17 models and use their ensemble for the competition, finishing in the top 27%.</p>
       </li>
       <li>
-        <div><h3>Sequence Acceleration Benchmark</h3><span class="cat">Learning Curves</span></div>
+        <div><h3>Ninth-Order Runge–Kutta Methods</h3><span class="cat">Numerical Methods</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/runge-kutta-order9-lean">View project ↗</a>
+        <p>Directed AI models to construct 18 explicit 13-stage Runge–Kutta methods of order 9 with exact rational coefficients, each with an embedded 9(7) pair and a 14-stage 9(8) pair.</p>
+      </li>
+      <li>
+        <div><h3>Data Analysis with SQL: Data Job Market</h3><span class="cat">SQL</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/job_market_analysis">View project ↗</a>
+        <p>Analyzed ~1.6 million job postings to find the best-paid and most in-demand skills for data scientists.</p>
+      </li>
+      <li>
+        <div><h3>Household Finance Automation on Google Sheets</h3><span class="cat">in everyday use</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/bank-and-credit-card-tracker">View project ↗</a>
+        <p>Built a Google Sheets home finance application to handle several credit cards and bank accounts at the same time.</p>
+      </li>
+      <li>
+        <div><h3>Detecting Hidden Subgroups from Residual Shape</h3><span class="cat">simulation study, paused</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/finding-hidden-local-residual">View project ↗</a>
+        <p>Researched and developed a 4th moment-based algorithm to find hidden structure in features.</p>
+      </li>
+      <li>
+        <div><h3>OCR Output Verification Library</h3><span class="cat">research prototype, archived</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/ocr-render-verify">View project ↗</a>
+        <p>Established a pixel-based method to find minor discrepancies in OCR-detected text.</p>
+      </li>
+      <li>
+        <div><h3>Learning-Curve Prediction for Gradient Boosting</h3><span class="cat">Learning Curves</span></div>
         <a class="repo" href="https://github.com/drkianmaleki/sequence-acceleration-benchmark">View project ↗</a>
-        <p>Tested 51 learning-curve forecasting methods for gradient boosting in 18 regimes.</p>
+        <p>Fully explored the 52 sequence accelerators such as Padé and Shanks to predict the behavior of the learning curve without calculating all the individual terms of the series.</p>
       </li>
       <li>
-        <div><h3>AI Safety Projects (×2)</h3><span class="cat">AI Safety</span></div>
-        <p><a href="https://github.com/drkianmaleki/decided-mid-thought">Decided Mid-Thought</a> and <a href="https://github.com/drkianmaleki/reasoning-trace-experiments">Reasoning Trace Experiments</a>, pre-registered studies of reasoning models.</p>
+        <div><h3>Quantifying the Ambiguity of ML Classifiers</h3><span class="cat">Model Evaluation</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/ambiguity-framework">View project ↗</a>
+        <p>Developed three metrics that measure how many predictions fall near a classifier’s decision threshold, and how much precision, recall, and F1 degrade as the threshold moves.</p>
       </li>
       <li>
-        <div><h3>MLOps pipeline</h3><span class="cat">MLOps</span></div>
+        <div><h3>Reproducible ML Pipeline for Heart Disease Classification</h3><span class="cat">MLOps</span></div>
         <a class="repo" href="https://github.com/drkianmaleki/Heart-Disease-Prediction">View project ↗</a>
-        <p>DVC versioning, MLflow model registry, CI performance gates, and Evidently drift monitoring.</p>
+        <p>Built a simulated production-level ML workflow with data versioning (DVC), experiment tracking (MLflow), drift monitoring (Evidently) and pytest checks.</p>
       </li>
       <li>
-        <div><h3>Document Intelligence (×2)</h3><span class="cat">Document AI</span></div>
-        <p><a href="https://github.com/drkianmaleki/PharmaDoc-AI">PharmaDoc-AI</a>, a RAG chatbot for pharmaceutical documents with source-traceable answers, built in a Pfizer-sponsored externship; and a <a href="https://github.com/drkianmaleki/PDF-Document-Intelligence-Extractor">PDF Document Intelligence Extractor</a> for regulatory text.</p>
+        <div><h3>PDF Document Intelligence Extractor</h3><span class="cat">Document AI</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/PDF-Document-Intelligence-Extractor">View project ↗</a>
+        <p>Developed a tool that extracts dates from documents along with what the date represents in a key-value format.</p>
+      </li>
+      <li>
+        <div><h3>PharmaDoc-AI</h3><span class="cat">Pfizer-sponsored externship</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/PharmaDoc-AI">View project ↗</a>
+        <p>Built a retrieval-augmented generation (RAG) prototype that answers questions about healthcare supply-chain documents in different formats.</p>
+      </li>
+      <li>
+        <div><h3>AG News Classifier: End-to-End News Topic Classification</h3><span class="cat">NLP</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/AG-News-Classifier">View project ↗</a>
+        <p>Developed an end-to-end classifier that assigns news articles to different topics.</p>
+      </li>
+      <li>
+        <div><h3>Reasoning Trace Experiments</h3><span class="cat">AI Safety · BlueDot Impact</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/reasoning-trace-experiments">View project ↗</a>
+        <p>Tested where the answer takes shape in chain-of-thought and studied what affects it using resampling and LLM as judge.</p>
+      </li>
+      <li>
+        <div><h3>Decided Mid-Thought</h3><span class="cat">AI Safety · BlueDot Impact</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/decided-mid-thought">View project ↗</a>
+        <p>Studied the effect of evaluation awareness on a convoluted puzzle without a clear answer.</p>
+      </li>
+      <li>
+        <div><h3>LumberLex: Domain-Specific Product Normalization Engine</h3><span class="cat">Data Normalization</span></div>
+        <a class="repo" href="https://github.com/drkianmaleki/LumberLex">View project ↗</a>
+        <p>Built an application to address inconsistent lumber product names and a chatbot to explain each product further.</p>
       </li>
     </ul>
   </div>
@@ -184,6 +207,14 @@
           <span class="venue">Physical Review B</span>, 2025. Crystal fields, exchange and dipolar interactions, and noncollinear magnons of erbium oxide.
           <span class="where">Phys. Rev. B 112, 064434.</span>
           <a class="doi" href="https://doi.org/10.1103/v6n3-srt5">doi:10.1103/v6n3-srt5</a>
+        </div>
+      </li>
+      <li class="ref">
+        <span class="n">[3]</span>
+        <div>
+          <span class="venue">Patent Pending</span>, 2025. Methods of Modular Construction of 0D-State Tunnel Junction Devices and Methods of Use Thereof.
+          <span class="where">Co-inventor. Related research published in Nano Letters.</span>
+          <a class="doi" href="https://patents.google.com/patent/WO2025198675A1/en">International patent application WO2025198675A1</a>
         </div>
       </li>
     </ol>
@@ -247,14 +278,22 @@
       <h2 id="h-education">Education</h2>
     </div>
     <ol class="tl">
-      <li><span class="yr">2025</span><div><h3>Ph.D. Physics</h3><span class="org">University of Iowa</span></div></li>
-      <li><span class="yr">2017</span><div><h3>M.S. Physics</h3><span class="org">Creighton University</span></div></li>
+      <li><span class="yr">2025</span><div><h3>PhD in Theoretical Physics</h3><span class="org">University of Iowa</span><p>GPA: 4.03</p></div></li>
+      <li><span class="yr">2017</span><div><h3>MS in Theoretical Physics</h3><span class="org">Creighton University</span><p>GPA: 4.00</p></div></li>
+      <li><span class="yr">2008</span><div><h3>BS in Physics</h3><span class="org">University of Pune</span></div></li>
     </ol>
     <p class="label tl-label">Training</p>
     <ol class="tl">
       <li><span class="yr">Aug 2026 – Sep 2026</span><div><h3>Technical AI Safety Project</h3><span class="org">BlueDot Impact</span><p>Two chain-of-thought studies</p></div></li>
-      <li><span class="yr">Apr 2026 – Jul 2026</span><div><h3>AI-Powered Document Intelligence</h3><span class="org">Pfizer-Sponsored Externship</span></div></li>
-      <li><span class="yr">Aug 2025 – Dec 2025</span><div><h3>AI &amp; Machine Learning Program</h3><span class="org">TripleTen</span><p>36 weeks, 15+ end-to-end projects</p></div></li>
+      <li><span class="yr">Apr 2026 – Jul 2026</span><div><h3>AI-Powered Document Intelligence Extern</h3><span class="org">Pfizer-Sponsored Externship</span></div></li>
+      <li><span class="yr">Nov 2025 – Apr 2026</span><div><h3>AI &amp; Machine Learning Program (36 weeks)</h3><span class="org">TripleTen</span></div></li>
+      <li><span class="yr">Aug 2023</span><div><h3>Artificial Intelligence in Fundamental Physics</h3><span class="org">SLAC Summer Institute</span></div></li>
+      <li><span class="yr">Jul 2017</span><div><h3>Open Science Grid User School on HTC</h3><span class="org">University of Wisconsin–Madison</span></div></li>
+    </ol>
+    <p class="label tl-label">Awards &amp; Service</p>
+    <ol class="tl">
+      <li><span class="yr">2017</span><div><h3>AAPT Outstanding Physics Teaching Assistant</h3><span class="org">Creighton University</span></div></li>
+      <li><span class="yr"></span><div><h3>Senior graduate mentor for incoming graduate students, and Graduate Student Advisory Committee member (2019–2021)</h3><span class="org">University of Iowa</span></div></li>
     </ol>
   </div>
 </section>
@@ -266,11 +305,12 @@
       <p class="deck">Technical stack.</p>
     </div>
     <dl class="skills">
-      <div><dt>Programming</dt><dd>Python, SQL</dd></div>
-      <div><dt>Statistics</dt><dd>hypothesis testing, maximum likelihood estimation, Bayesian inference, bootstrap, Monte Carlo simulation</dd></div>
-      <div><dt>Machine Learning</dt><dd>classical machine learning, SHAP explainability, probability calibration, PSI drift monitoring</dd></div>
-      <div><dt>Libraries &amp; Tools</dt><dd>Pandas, NumPy, scikit-learn, Git, Docker, MLflow</dd></div>
-      <div><dt>Generative AI</dt><dd>RAG, LLM APIs, LLM evaluation</dd></div>
+      <div><dt>Programming &amp; Computing</dt><dd>Python, SQL, Fortran, Mathematica, Linux, High-Performance Computing (HPC), Git</dd></div>
+      <div><dt>Statistics &amp; Probability</dt><dd>Statistical inference, Hypothesis testing, Bayesian inference, Maximum likelihood estimation (MLE), Experimental design, Bootstrap resampling, Monte Carlo simulation, Stochastic processes, Time-series analysis, Uncertainty quantification</dd></div>
+      <div><dt>Data Science &amp; Machine Learning</dt><dd>NumPy, pandas, Polars, SciPy, scikit-learn, XGBoost, Classification, Regression, Model evaluation, Probability calibration</dd></div>
+      <div><dt>Artificial Intelligence</dt><dd>LLM evaluation, LLM as judge, Reasoning-trace analysis, Retrieval-augmented generation (RAG), Document extraction (PDF, OCR), Natural language processing (NLP), AI agent orchestration, LLM APIs (OpenAI-compatible)</dd></div>
+      <div><dt>Mathematics &amp; Numerical Methods</dt><dd>Numerical linear algebra, Numerical optimization, Numerical integration (Runge–Kutta), Dimensionality reduction, Fourier analysis</dd></div>
+      <div><dt>Additional Tools &amp; Frameworks</dt><dd>Docker, DVC, MLflow, GitHub Actions, pytest, AWS (SageMaker, S3, Bedrock)</dd></div>
     </dl>
   </div>
 </section>

@@ -105,6 +105,8 @@ svg{max-width:100%;height:auto}
 .abstract{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:1.3rem;flex:1 0 auto;max-width:40rem;border-top:1px solid var(--rule);padding-top:1.1rem}
 .abstract .label{padding-top:.35rem}
 .abstract p{font-size:1.0625rem;line-height:1.6}
+.abstract p + p{margin-top:.8rem}
+.abstract sub{line-height:0}
 .abstract strong{font-weight:500;font-style:italic}
 @media (max-width: 639px){.abstract{grid-template-columns:1fr;gap:.5rem}.abstract .quick{grid-column:1;padding-top:.9rem}}
 .quick{grid-column:2;align-self:end;display:flex;flex-wrap:wrap;align-items:baseline;gap:.7rem 1.8rem;margin-bottom:.1rem;font-family:var(--mono);font-size:1rem;line-height:1.2}
