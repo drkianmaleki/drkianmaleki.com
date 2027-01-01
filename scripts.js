@@ -1,7 +1,7 @@
 // drkianmaleki.com — behaviour
 // 1. Theme: Midnight by default, Paper from the toggle in the running head (remembered per browser).
 // 2. Weekly phrase: same list and week rule as before; it also turns over every 9 s while the page is open; click to skip.
-// 3. Figure 1: a feed-forward network running forward passes on a canvas.
+// 3. Title-block drawing: a feed-forward network running forward passes on a canvas.
 (function(){
   // Midnight by default; the visitor can switch to paper, and the choice is remembered in this browser.
   var root=document.documentElement, btn=document.getElementById('mode');
@@ -47,7 +47,7 @@
 })();
 
 (function(){
-  // Figure 1: a feed-forward network running forward passes.
+  // Title-block drawing: a feed-forward network running forward passes.
   // Each pass: inputs light up, signal travels along the edges from active units,
   // the receiving layer flashes and settles, and so on to the output; then everything fades.
   var cv=document.getElementById('net'); if(!cv) return;
@@ -158,12 +158,6 @@
     ctx.fillStyle=cols.ink2;ctx.font='11px "Xanh Mono", "Courier New", monospace';ctx.textAlign='center';
     var names=['input','hidden','hidden','output'];
     for(i=0;i<L;i++){ctx.fillText(names[i],byLayer[i][0].x,H-H*0.16+28);}
-    var done=lit(L-1,ph);
-    if(done>0.01){
-      ctx.globalAlpha=done;ctx.textAlign='right';ctx.fillStyle=cols.ink2;
-      ctx.fillText('argmax = y'+(best.i+1)+'   p = '+best.a.toFixed(2),W-W*0.02,H-6);
-      ctx.globalAlpha=1;
-    }
   }
   var period=5200, t0=null, last=1;
   function frame(now){

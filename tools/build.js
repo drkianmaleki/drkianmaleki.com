@@ -1,4 +1,4 @@
-// drkianmaleki.com — regenerate the typeset equations and the SVG figure (Figure 2) in index.html.
+// drkianmaleki.com — regenerate the typeset equations and the SVG figure (Figure 1) in index.html.
 //
 //   cd tools && npm install && node build.js
 //
@@ -24,7 +24,7 @@ const EQ = {
 
 function fmt(n) { return Number(n.toFixed(2)); }
 
-// Figure 2: schematic two-branch magnon dispersion across the first Brillouin zone.
+// Figure 1: schematic two-branch magnon dispersion across the first Brillouin zone.
 function dispersionSVG() {
   const W = 380, H = 270, L = 44, R = 16, T = 18, B = 44;
   const pw = W - L - R, ph = H - T - B;
